@@ -9,6 +9,7 @@
 - Backend developer building reliable and secure backend systems.
 - Main backend programming language is Java.
 - I am deeply interested in building and understanding backend systems that serve millions of users.
+- You can check out my latest project here [Tweet Audit CLI](https://github.com/olujobii/tweet-audit)
 
 ---
 
